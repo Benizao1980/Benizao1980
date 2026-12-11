@@ -18,7 +18,7 @@ My research considers how population structure, recombination and ecology shape 
 | --- | --- | --- |
 | [ResistArch](https://github.com/Benizao1980/Resistance-Architectures) | Characterising and visualising supplied genomic annotations, with explicit evidence uncertainty. | [0.1.0a1 · DOI](https://doi.org/10.5281/zenodo.25016211) |
 | [ICassigner](https://github.com/Benizao1980/ICassigner) | Harmonising existing international-clone labels and reporting uncertainty. | [0.1.1 · DOI](https://doi.org/10.5281/zenodo.25107672) |
-| [BAMPS](https://github.com/Benizao1980/BAMPS) | Source-only research scripts for bacterial AMR modelling and prediction. | [0.1.0 · DOI](https://doi.org/10.5281/zenodo.25107746) |
+| [BAMPS](https://github.com/Benizao1980/BAMPS) | Models bacterial antimicrobial resistance using genetic determinants and population structure. | [0.1.0 · DOI](https://doi.org/10.5281/zenodo.25107746) |
 
 ### Explore the software collection
 
