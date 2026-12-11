@@ -1,47 +1,54 @@
-## Ben Pascoe
+<p align="center"><a href="https://pascoelab.com"><img src="https://raw.githubusercontent.com/Benizao1980/pascoe-lab/a463d36e32b8ce2aec9ee9fe7ac356c5e3b37b14/assets/logo/pascoe-lab-lockup.svg" width="300" alt="Pascoe Lab — bacterial genomics and evolution"></a></p>
 
-I’m a microbiologist working on how bacterial pathogens evolve, spread, and acquire antimicrobial resistance — and on how we can turn population genomic data into evidence that is usable for epidemiology, surveillance, and intervention.
+# Ben Pascoe
 
-A unifying theme of my work is that **pathogen populations are structured, recombining, and ecologically constrained**, and that analytical tools need to make those features explicit rather than treat them as noise. Much of what I do sits at the boundary between population genomics, statistical inference, and interpretable machine learning.
+**Microbial genomics · Evolution · One Health**
 
-Alongside empirical research, I develop software that reflects this perspective.
+I’m a microbiologist working on how bacterial pathogens evolve, spread and acquire antimicrobial resistance — and how population genomic data can inform epidemiology, surveillance and intervention.
 
----
+My research considers how population structure, recombination and ecology shape bacterial diversity. Alongside empirical work, I develop research software that makes these features easier to explore, interpret and communicate.
 
-### A connected set of tools
+[Pascoe Lab](https://pascoelab.com) · [Research resources](https://pascoelab.com/resources.html) · [ORCID](https://orcid.org/0000-0001-6376-5121) · [Publications](https://pascoelab.com/publications.html)
 
-The main repositories here form a deliberately linked workflow rather than independent projects:
+## Research software
 
-- **PANOPTICON**  
-  Tools for exploring population structure, gene content, and ecological signal in bacterial pangenomes. This is where hypotheses are generated: lineage structure, host association, co-adaptation, and constraint.
+### Published, citable software
 
-- **SourceRunnerML**  
-  Builds on that structure to perform microbial source attribution from cgMLST and gene presence/absence data. Rather than forcing single assignments, it represents uncertainty, mixed signals, and overlap between sources — reflecting how transmission actually occurs.
+| Tool | What it is for | Published version |
+| --- | --- | --- |
+| [ResistArch](https://github.com/Benizao1980/Resistance-Architectures) | Characterising and visualising supplied genomic annotations, with explicit evidence uncertainty. | [0.1.0a1 · DOI](https://doi.org/10.5281/zenodo.25016211) |
+| [ICassigner](https://github.com/Benizao1980/ICassigner) | Harmonising existing international-clone labels and reporting uncertainty. | [0.1.1 · DOI](https://doi.org/10.5281/zenodo.25107672) |
+| [BAMPS](https://github.com/Benizao1980/BAMPS) | Research software for bacterial AMR modelling and prediction. | [0.1.0 · DOI](https://doi.org/10.5281/zenodo.25107746) |
 
-- **BAMPS-ML**  
-  Extends the same philosophy to antimicrobial resistance, combining rule-based determinants and machine learning to predict MICs and interrogate the evolutionary architecture of resistance within and across lineages.
+### Explore the software collection
 
-Together, these tools support a workflow that moves from **population structure → attribution → phenotype prediction**, while remaining transparent and biologically interpretable.
+| Tool | Research focus |
+| --- | --- |
+| [PhyloCloud](https://github.com/Benizao1980/PhyloCloud) | Visualising phylogenetic diversity with cloud and canopy representations. |
+| [LINwalker](https://github.com/Benizao1980/LINwalker) | Exploring hierarchical LIN-code population annotations. |
+| [PANOPTICON](https://github.com/Benizao1980/PANOPTICON) | Exploring pangenome structure, gene content and ecological patterns. |
+| [SourceRunnerML](https://github.com/Benizao1980/SourceRunnerML) | Microbial source-attribution research software. |
+| [MOMENTO](https://github.com/Benizao1980/MOMENTO-MethyLome) | Developing tools for comparative methylome research. |
+| [Pascoe Plot Style](https://github.com/Benizao1980/Ben-style) | Consistent scientific figures in Python and R. |
 
----
+## Science through visualisation
 
-### Research context and interests
+<a href="https://github.com/Benizao1980/PhyloCloud"><img src="https://raw.githubusercontent.com/Benizao1980/PhyloCloud/6bc0fa3c87c372ca50c9e67a33e624220fc59c6c/examples/figures/canopy-preview.jpg" width="640" alt="Botanical canopy visualisation of a synthetic phylogeny using PhyloCloud"></a>
 
-My research focuses on:
-- genomic epidemiology of enteric and opportunistic bacterial pathogens  
-- host adaptation, zoonotic transmission, and ecological structure  
-- evolution and prediction of antimicrobial resistance  
-- integrating population genetics with machine learning in recombining bacteria  
+**PhyloCloud** — a software-generated canopy view of a fictional tree. [Explore the project and examples](https://github.com/Benizao1980/PhyloCloud).
 
-A particular interest is developing methods that remain informative under real-world conditions: incomplete sampling, recombination, mixed sources, and strong lineage effects.
+<a href="https://github.com/Benizao1980/Resistance-Architectures"><img src="https://raw.githubusercontent.com/Benizao1980/Resistance-Architectures/fd5a5ef62378f86798388c2cad16944b6c6ce253/docs/images/circular-coordinate-concept.svg" width="640" alt="Conceptual diagram of a circular coordinate system and its linear representation"></a>
 
----
+**ResistArch** — a conceptual illustration of circular genomic coordinates. Not an empirical result. [Explore the project and documentation](https://github.com/Benizao1980/Resistance-Architectures).
 
-### Use, collaboration, and citation
+## Research interests
 
-Most repositories here evolve alongside active research projects and manuscripts.  
-Issues, discussions, and collaboration are welcome, and repository READMEs provide guidance on use and citation where appropriate.
+Genomic epidemiology · bacterial population structure · host adaptation · zoonotic transmission · antimicrobial resistance · interpretable computational methods.
 
----
+## Learn, use and collaborate
+
+Each repository contains its own documentation, status, licence and citation guidance. Published archives are linked above; other projects are at varying stages of development. Issues, feedback and collaboration are welcome.
+
+For research projects, people, publications and training resources, visit **[pascoelab.com](https://pascoelab.com)**.
 
 Oxford · microbial genomics · One Health
