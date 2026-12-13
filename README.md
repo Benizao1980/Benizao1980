@@ -19,6 +19,7 @@ My research considers how population structure, recombination and ecology shape 
 | [ResistArch](https://github.com/Benizao1980/Resistance-Architectures) | Characterising and visualising supplied genomic annotations, with explicit evidence uncertainty. | [0.1.0a1 · DOI](https://doi.org/10.5281/zenodo.25016211) |
 | [ICassigner](https://github.com/Benizao1980/ICassigner) | Harmonising existing international-clone labels and reporting uncertainty. | [0.1.1 · DOI](https://doi.org/10.5281/zenodo.25107672) |
 | [BAMPS](https://github.com/Benizao1980/BAMPS) | Models bacterial antimicrobial resistance using genetic determinants and population structure. | [0.1.0 · DOI](https://doi.org/10.5281/zenodo.25107746) |
+| <img src="https://raw.githubusercontent.com/Benizao1980/SourceRunnerML/e449ea46db5a5e6ed39c1a72e47e0bb21716d416/sourcerunner_logo_square_tron.svg" width="56" alt="SourceRunnerML logo"><br>[SourceRunnerML](https://github.com/Benizao1980/SourceRunnerML) | Microbial source-attribution research software. | [1.1.0a1 · DOI](https://doi.org/10.5281/zenodo.25139339) |
 
 ### Explore the software collection
 
@@ -27,7 +28,6 @@ My research considers how population structure, recombination and ecology shape 
 | [PhyloCloud](https://github.com/Benizao1980/PhyloCloud) | Visualising phylogenetic diversity with cloud and canopy representations. |
 | <img src="https://raw.githubusercontent.com/Benizao1980/LINwalker/57828800b5764bcf65466152fe44fecd19bb255c/linwalker_logo_variantA_steps.svg" width="56" alt="LINwalker logo"><br>[LINwalker](https://github.com/Benizao1980/LINwalker) | Exploring hierarchical LIN-code population annotations. |
 | [PANOPTICON](https://github.com/Benizao1980/PANOPTICON) | Exploring pangenome structure, gene content and ecological patterns. |
-| <img src="https://raw.githubusercontent.com/Benizao1980/SourceRunnerML/e449ea46db5a5e6ed39c1a72e47e0bb21716d416/sourcerunner_logo_square_tron.svg" width="56" alt="SourceRunnerML logo"><br>[SourceRunnerML](https://github.com/Benizao1980/SourceRunnerML) | Microbial source-attribution research software. |
 | [MOMENTO](https://github.com/Benizao1980/MOMENTO-MethyLome) | Developing tools for comparative methylome research. |
 | [Pascoe Plot Style](https://github.com/Benizao1980/Ben-style) | Consistent scientific figures in Python and R. |
 
